@@ -2,6 +2,8 @@
 
 Landing page interaktif Puri Maleo dengan latar perjalanan 3D melalui jalan rindang, pergantian suasana berdasarkan waktu, cuaca interaktif, dan mode pantai yang aktif otomatis.
 
+https://www.purimaleo.my.id
+
 **Konsep:** idea by alendwahida  
 **File utama:** `index.html`
 
